@@ -1,14 +1,14 @@
 apiVersion: argoproj.io/v1alpha1
 kind: WorkflowTemplate
 metadata:
-  name: code-pipeline mahen-house-pricing # executable id, must be unique across all your workflows (YAML files), please modify this to any value (e.g. code-pipeline-12345) if you are not the only user of your SAP AI Core instance.
+  name: code-pipeline mahen # executable id, must be unique across all your workflows (YAML files), please modify this to any value (e.g. code-pipeline-12345) if you are not the only user of your SAP AI Core instance.
   annotations:
     scenarios.ai.sap.com/description: "mahen Tutorial to add custom code to SAP AI Core"
-    scenarios.ai.sap.com/name: "Code (Tutorial)-mahen-house-pricing"
+    scenarios.ai.sap.com/name: "Code (Tutorial)-mahenhousepricing"
     executables.ai.sap.com/description: "mahen Trains model on median house prices"
     executables.ai.sap.com/name: "House Price (Sklearn Example)"
   labels:
-    scenarios.ai.sap.com/id: "learning-code-mahen-house-pricing"
+    scenarios.ai.sap.com/id: "learning-code-mahen"
     ai.sap.com/version: "1.0"
 spec:
   imagePullSecrets:
